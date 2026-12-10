@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OceanLink Ferry Booking | Book a Trip</title>
+<link rel="stylesheet" href="oceanlink.css">
+<script src="oceanlink.js" defer></script>
+</head>
+<body>
+<nav aria-label="Main navigation">
+<a href="ProjectDesignPlan_AZADA.html">HOME</a>
+<a class="active" href="book.html">Book a trip</a>
+<a href="schedule.html">Schedule</a>
+<a href="destinations.html">Destinations</a>
+<a href="rates.html">Rates</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+<a class="login" href="login.html">Login</a>
+</nav>
+<main>
+<section class="split-book" id="book">
+<div class="trip-panel">
+<h2>Trip Details</h2>
+
+<form id="trip-form">
+
+<div class="field">
+<label>📍 From</label>
+<select id="from" required>
+<option value="">Select departure port</option>
+<option>Manila</option>
+<option>Cebu</option>
+<option>Batangas</option>
+<option>Puerto Galera</option>
+</select>
+</div>
+
+<div class="field">
+<label>📍 To</label>
+<select id="to" required>
+<option value="">Select destination port</option>
+<option>Cebu</option>
+<option>Manila</option>
+<option>Batangas</option>
+<option>Puerto Galera</option>
+</select>
+</div>
+
+<div class="field">
+<label>Departure date</label>
+<input id="departure" type="date" required>
+</div>
+
+<div class="field">
+<label>Return Date</label>
+<input id="return" type="date">
+</div>
+
+<div class="field">
+<label>Passengers</label>
+<select id="passengers">
+<option>1 Passenger</option>
+<option>2 Passengers</option>
+<option>3 Passengers</option>
+<option>4 Passengers</option>
+<option>5 Passengers</option>
+</select>
+</div>
+
+<button class="primary" type="submit">
+Find Flights ➜
+</button>
+
+</form>
+</div>
+
+<div class="book-photo">
+<div class="photo-note">
+<h2>Book a Trip</h2>
+<p>Plan your journey with ease.</p>
+</div>
+</div>
+</section>
+</main>
+<footer>
+<strong>OceanLink</strong>
+<ul class="footer-nav" aria-label="Page navigation">
+<li><a href="ProjectDesignPlan_AZADA.html">HOME</a></li>
+<li><a href="book.html">Book a trip</a></li>
+<li><a href="schedule.html">Schedule</a></li>
+<li><a href="destinations.html">Destinations</a></li>
+<li><a href="rates.html">Rates</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="login.html">Login</a></li>
+</ul><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OceanLink Ferry Booking | Schedule</title>
+<link rel="stylesheet" href="oceanlink.css">
+<script src="oceanlink.js" defer></script>
+</head>
+<body>
+<nav aria-label="Main navigation">
+<a href="ProjectDesignPlan_AZADA.html">HOME</a>
+<a href="book.html">Book a trip</a>
+<a class="active" href="schedule.html">Schedule</a>
+<a href="destinations.html">Destinations</a>
+<a href="rates.html">Rates</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+<a class="login" href="login.html">Login</a>
+</nav>
+<main>
+<section id="schedule">
+<div class="schedule-hero">
+<div class="hero-heading">
+<h2>Ferry Schedules</h2>
+<p>Find the latest schedules<br>for your travel.</p>
+</div>
+</div>
+
+<div class="schedule-content">
+<div class="tabs">
+<button class="tab active" data-route="Manila - Cebu">Manila - Cebu</button>
+<button class="tab" data-route="Manila - Batangas">Manila - Batangas</button>
+<button class="tab" data-route="Cebu - Manila">Cebu - Manila</button>
+<button class="tab" data-route="Batangas - Puerto Galera">Batangas - Puerto Galera</button>
+</div>
+
+<table>
+<thead>
+<tr>
+<th>Departure</th>
+<th>Arrival</th>
+<th>Duration</th>
+<th>Operator</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody id="schedule-rows"></tbody>
+</table>
+</div>
+</section>
+</main>
+<footer>
+<strong>OceanLink</strong>
+<ul class="footer-nav" aria-label="Page navigation">
+<li><a href="ProjectDesignPlan_AZADA.html">HOME</a></li>
+<li><a href="book.html">Book a trip</a></li>
+<li><a href="schedule.html">Schedule</a></li>
+<li><a href="destinations.html">Destinations</a></li>
+<li><a href="rates.html">Rates</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="login.html">Login</a></li>
+</ul>
+<p>© 2026 OceanLink Ferry Travel. Sail your way to new adventures.</p>
+</footer><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OceanLink Ferry Booking | Destinations</title>
+<link rel="stylesheet" href="oceanlink.css">
+<script src="oceanlink.js" defer></script>
+</head>
+<body>
+<nav aria-label="Main navigation">
+<a href="ProjectDesignPlan_AZADA.html">HOME</a>
+<a href="book.html">Book a trip</a>
+<a href="schedule.html">Schedule</a>
+<a class="active" href="destinations.html">Destinations</a>
+<a href="rates.html">Rates</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+<a class="login" href="login.html">Login</a>
+</nav>
+<main>
+<section id="destinations">
+<div class="destination-hero">
+<div class="hero-heading">
+<h2>Our destinations</h2>
+<p>Discover the breatching beuty of the philippines.</p>
+</div>
+</div>
+
+<div class="destinations">
+<div class="destination-grid">
+
+<div class="destination-card">
+<img src="https://cdn.sanity.io/images/nxpteyfv/goguides/e795448cde308c144b5f8eead81b52a5b9a5f4e7-1600x1066.jpg" alt="Boracay">
+<span>Boracay</span>
+</div>
+
+<div class="destination-card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwCtiqJEl4kJsLt_KlAhVtxAUomGNlzYVGg-X4x7GrTg&s=10" alt="Palawan">
+<span>Palawan</span>
+</div>
+
+<div class="destination-card">
+<img src="https://amoureux-du-monde.com/wp-content/uploads/2026/05/Cebu-2-1-scaled.jpg" alt="Cebu">
+<span>Cebu</span>
+</div>
+
+<div class="destination-card">
+<img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/847138431.jpg?k=77d17c92199264c12c4309bf9a82eaee330172ccc601b24d314933847f22494b&o=" alt="Bohol">
+<span>Bohol</span>
+</div>
+
+<div class="destination-card">
+<img src="https://ocarramedia.com/wp-content/uploads/2026/03/Siargao-Island-Page-Hero-cloud9-surfer-boardwalk-perspective.webp" alt="Siargao">
+<span>Siargao</span>
+</div>
+
+<div class="destination-card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKLVLzpcukVTahMNywWxn5XqBl-GFZJ8gy-V2k0qXbzA&s=10" alt="Puerto Princesa">
+<span>Puerto Princesa</span>
+</div>
+
+</div>
+</div>
+</section>
+</main>
+<footer>
+<strong>OceanLink</strong>
+<ul class="footer-nav" aria-label="Page navigation">
+<li><a href="ProjectDesignPlan_AZADA.html">HOME</a></li>
+<li><a href="book.html">Book a trip</a></li>
+<li><a href="schedule.html">Schedule</a></li>
+<li><a href="destinations.html">Destinations</a></li>
+<li><a href="rates.html">Rates</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="login.html">Login</a></li>
+</ul>
+<p>© 2026 OceanLink Ferry Travel. Sail your way to new adventures.</p>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
+<p>© 2026 OceanLink Ferry Travel. Sail your way to new adventures.</p><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OceanLink Ferry Booking | Rates</title>
+<link rel="stylesheet" href="oceanlink.css">
+<script src="oceanlink.js" defer></script>
+</head>
+<body>
+<nav aria-label="Main navigation">
+<a href="ProjectDesignPlan_AZADA.html">HOME</a>
+<a href="book.html">Book a trip</a>
+<a href="schedule.html">Schedule</a>
+<a href="destinations.html">Destinations</a>
+<a class="active" href="rates.html">Rates</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+<a class="login" href="login.html">Login</a>
+</nav>
+<main>
+<section id="rates">
+<div class="rates-hero">
+<div class="hero-heading">
+<h2>Ticket Rates</h2>
+<p>Affordable fares for every journey.</p>
+</div>
+</div>
+
+<div class="rates">
+<div class="rate-grid">
+
+<div class="rate-card">
+<h3>Economy<br>class</h3>
+<strong>$650</strong>
+</div>
+
+<div class="rate-card">
+<h3>Business<br>Class</h3>
+<strong>$1,150</strong>
+</div>
+
+<div class="rate-card">
+<h3>VIP Class</h3>
+<strong>$5,650</strong>
+</div>
+
+</div>
+</div>
+</section>
+</main>
+<footer>
+<strong>OceanLink</strong>
+<ul class="footer-nav" aria-label="Page navigation">
+<li><a href="ProjectDesignPlan_AZADA.html">HOME</a></li>
+<li><a href="book.html">Book a trip</a></li>
+<li><a href="schedule.html">Schedule</a></li>
+<li><a href="destinations.html">Destinations</a></li>
+<li><a href="rates.html">Rates</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="login.html">Login</a></li>
+</ul>
+<p>© 2026 OceanLink Ferry Travel. Sail your way to new adventures.</p>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OceanLink Ferry Booking | About</title>
+<link rel="stylesheet" href="oceanlink.css">
+<script src="oceanlink.js" defer></script>
+</head>
+<body>
+<nav aria-label="Main navigation">
+<a href="ProjectDesignPlan_AZADA.html">HOME</a>
+<a href="book.html">Book a trip</a>
+<a href="schedule.html">Schedule</a>
+<a href="destinations.html">Destinations</a>
+<a href="rates.html">Rates</a>
+<a class="active" href="about.html">About</a>
+<a href="contact.html">Contact</a>
+<a class="login" href="login.html">Login</a>
+</nav>
+<main>
+<section class="info-section" id="about">
+<h2>About OceanLink</h2>
+<p>Welcome to OceanLink Cruise Ship, where every journey becomes an unforgettable adventure! We are dedicated to providing safe, comfortable, and enjoyable sea travel for everyone. Our goal is to connect people to beautiful destinations while offering excellent service, relaxing accommodations, and amazing ocean views. Whether you are traveling with family, friends, or loved ones, OceanLink makes every trip special. Experience the beauty of the ocean and create wonderful memories with us.</p>
+<p>OceanLink Cruise Ship - Sail with Comfort, Explore with Adventure!</p>
+</section>
+</main>
+<footer>
+<strong>OceanLink</strong>
+<ul class="footer-nav" aria-label="Page navigation">
+<li><a href="ProjectDesignPlan_AZADA.html">HOME</a></li>
+<li><a href="book.html">Book a trip</a></li>
+<li><a href="schedule.html">Schedule</a></li>
+<li><a href="destinations.html">Destinations</a></li>
+<li><a href="rates.html">Rates</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="login.html">Login</a></li>
+</ul>
+<p>© 2026 OceanLink Ferry Travel. Sail your way to new adventures.</p>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OceanLink Ferry Booking | Contact</title>
+<link rel="stylesheet" href="oceanlink.css">
+<script src="oceanlink.js" defer></script>
+</head>
+<body>
+<nav aria-label="Main navigation">
+<a href="ProjectDesignPlan_AZADA.html">HOME</a>
+<a href="book.html">Book a trip</a>
+<a href="schedule.html">Schedule</a>
+<a href="destinations.html">Destinations</a>
+<a href="rates.html">Rates</a>
+<a href="about.html">About</a>
+<a class="active" href="contact.html">Contact</a>
+<a class="login" href="login.html">Login</a>
+</nav>
+<main>
+<section class="info-section" id="contact">
+<h2>Contact Information</h2>
+<p>
+Have a question about your trip?
+We're here to help you plan your next sea adventure.
+</p>
+<p>
+<strong>Email:</strong> hello@oceanlink.example |
+<strong>Phone:</strong> 63+ 967 066 3030
+</p>
+</section>
+</main>
+<footer>
+<strong>OceanLink</strong>
+<ul class="footer-nav" aria-label="Page navigation">
+<li><a href="ProjectDesignPlan_AZADA.html">HOME</a></li>
+<li><a href="book.html">Book a trip</a></li>
+<li><a href="schedule.html">Schedule</a></li>
+<li><a href="destinations.html">Destinations</a></li>
+<li><a href="rates.html">Rates</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="login.html">Login</a></li>
+</ul>
+<p>© 2026 OceanLink Ferry Travel. Sail your way to new adventures.</p>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OceanLink Ferry Booking | Login</title>
+<link rel="stylesheet" href="oceanlink.css">
+<script src="oceanlink.js" defer></script>
+</head>
+<body>
+<nav aria-label="Main navigation">
+<a href="ProjectDesignPlan_AZADA.html">HOME</a>
+<a href="book.html">Book a trip</a>
+<a href="schedule.html">Schedule</a>
+<a href="destinations.html">Destinations</a>
+<a href="rates.html">Rates</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+<a class="login active" href="login.html" aria-current="page">Login</a>
+</nav>
+<main>
+<section class="login-section">
+<form class="login-card" id="login-form">
+<h1>Welcome back</h1>
+<p>Sign in to continue your OceanLink journey.</p>
+<div class="field">
+<label for="login-email">Email address</label>
+<input id="login-email" name="email" type="email" autocomplete="email" required>
+</div>
+<div class="field">
+<label for="login-password">Password</label>
+<input id="login-password" name="password" type="password" autocomplete="current-password" required>
+</div>
+<button class="primary" type="submit">Log in</button>
+</form>
+</section>
+</main>
+<footer>
+<strong>OceanLink</strong>
+<ul class="footer-nav" aria-label="Page navigation">
+<li><a href="ProjectDesignPlan_AZADA.html">HOME</a></li>
+<li><a href="book.html">Book a trip</a></li>
+<li><a href="schedule.html">Schedule</a></li>
+<li><a href="destinations.html">Destinations</a></li>
+<li><a href="rates.html">Rates</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="login.html" aria-current="page">Login</a></li>
+</ul>
+<p>© 2026 OceanLink Ferry Travel. Sail your way to new adventures.</p>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
+
+</html>
+</html>
+</body>
+</html>
